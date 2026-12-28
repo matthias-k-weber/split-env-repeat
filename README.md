@@ -1,0 +1,1 @@
+Loads Neovim split-resize repeat settings from a YAML template and emits flat key=value pairs while exiting cleanly on broken stdout pipes.
