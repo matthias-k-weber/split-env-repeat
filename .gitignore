@@ -1,0 +1,10 @@
+.direnv/
+.DS_Store
+.env.*.local
+*.orig
+*.swo
+*.tmp
+dist/
+lazy-lock.json
+target/
+tmp/
